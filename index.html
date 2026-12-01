@@ -3,71 +3,81 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>9-Slice Studios</title>
-<meta name="description" content="9-Slice Studios is an independent studio making apps, including FitFuel, a food log and workout tracker.">
+<title>9-Slice Studios · Apps made with care</title>
+<meta name="description" content="9-Slice Studios LLC is an independent software studio. We make FitFuel, a food log and workout tracker that works offline and keeps your data on your device.">
 <meta name="application-name" content="9-Slice Studios">
 <meta property="og:site_name" content="9-Slice Studios">
 <meta property="og:title" content="9-Slice Studios">
-<meta property="og:description" content="An independent studio making apps people use every day.">
+<meta property="og:description" content="An independent software studio making apps people use every day.">
+<meta property="og:url" content="https://9-slicestudios.com/">
+<meta property="og:image" content="https://9-slicestudios.com/logo.png">
+<link rel="canonical" href="https://9-slicestudios.com/">
 <meta name="theme-color" content="#F3F3F1">
 <link rel="icon" type="image/png" href="logo.png">
 <link rel="apple-touch-icon" href="logo.png">
-<style>
-/* The company page for 9-Slice Studios. One static file, no scripts, no tracking. Same calm, flat look as FitFuel. */
-:root {
-  --paper: #F3F3F1; --card: #FFFFFF; --soft: #E9E9E6; --ink: #23272B; --muted: #5A6066; --accent: #AD4516; --on-accent: #FFFFFF; --focus: #2B6CB0;
-  color-scheme: light dark;
-}
-@media (prefers-color-scheme: dark) {
-  :root { --paper: #131415; --card: #1D1F21; --soft: #282A2D; --ink: #ECEBE8; --muted: #A0A4A8; --accent: #FF9A5C; --on-accent: #2B1200; --focus: #90B8E0; }
-}
-* { box-sizing: border-box; }
-html { -webkit-text-size-adjust: 100%; overflow-x: hidden; }
-body { margin: 0; background: var(--paper); color: var(--ink); font: 1rem/1.55 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
-.wrap { max-width: 44rem; margin: 0 auto; padding: max(2.5rem, env(safe-area-inset-top)) 1rem 3rem; }
-.brand { display: flex; align-items: center; gap: 0.75rem; }
-.mark { width: 2.75rem; height: 2.75rem; flex: none; display: block; }
-.brand b { font-size: 1.125rem; font-weight: 700; letter-spacing: -0.01em; }
-h1 { margin: 2rem 0 0.5rem; font-size: clamp(1.75rem, 6vw, 2.5rem); line-height: 1.15; font-weight: 700; letter-spacing: -0.02em; text-wrap: balance; }
-.lede { margin: 0 0 2rem; color: var(--muted); font-size: 1.0625rem; max-width: 34rem; }
-h2 { margin: 2.25rem 0 0.75rem; font-size: 0.875rem; font-weight: 600; color: var(--muted); }
-.card { display: block; background: var(--card); border-radius: 0.875rem; padding: 1.125rem; margin-bottom: 0.75rem; color: inherit; text-decoration: none; }
-.card h3 { margin: 0 0 0.25rem; font-size: 1.0625rem; font-weight: 600; }
-.card p { margin: 0; color: var(--muted); font-size: 0.9375rem; }
-.card .go { display: inline-block; margin-top: 0.75rem; color: var(--accent); font-weight: 600; font-size: 0.9375rem; }
-a.card:focus-visible, a:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; border-radius: 0.5rem; }
-a { color: var(--accent); }
-.contact { background: var(--soft); }
-footer { margin-top: 2.5rem; color: var(--muted); font-size: 0.8125rem; }
-footer a { color: inherit; }
-</style>
+<link rel="stylesheet" href="site.css">
 </head>
 <body>
-<main class="wrap">
-  <div class="brand">
-    <img class="mark" src="logo.png" alt="9-Slice Studios" width="44" height="44">
-    <b>9-Slice Studios</b>
-  </div>
+<div class="wrap">
+  <header class="site">
+    <a class="brand" href="./"><img class="mark" src="logo.png" alt="" width="44" height="44"><b>9-Slice Studios</b></a>
+    <nav aria-label="Site">
+      <a href="./" aria-current="page">Home</a>
+      <a href="products.html">Products</a>
+      <a href="about.html">About</a>
+      <a href="support.html">Support</a>
+    </nav>
+  </header>
 
-  <h1>Apps made with care.</h1>
-  <p class="lede">9-Slice Studios is an independent studio. We build tools people use every day.</p>
+  <main>
+    <h1>Apps made with care.</h1>
+    <p class="lede">9-Slice Studios is an independent software studio. We design, build and support apps that people use every day, and we build them to be fast, private and easy to use on any phone.</p>
+    <div class="btns">
+      <a class="btn" href="products.html">See what we make</a>
+      <a class="btn ghost" href="support.html">Contact us</a>
+    </div>
 
-  <h2>What we make</h2>
-  <a class="card" href="fitfuel/">
-    <h3>FitFuel</h3>
-    <p>A food log and workout tracker that works offline and needs no account. Log meals, follow your workouts and plan your body composition.</p>
-    <span class="go">Open FitFuel</span>
-  </a>
+    <h2>Our first app</h2>
+    <div class="card">
+      <span class="tag">Health and fitness</span>
+      <h3>FitFuel</h3>
+      <p>A food log and workout tracker in one app. Log meals from a large food database or by scanning a barcode, follow your training programs set by set, and plan your body composition with built-in calculators.</p>
+      <ul>
+        <li>Works offline and needs no account</li>
+        <li>Your data stays on your device unless you turn on sync</li>
+        <li>Optional sync is end-to-end encrypted</li>
+        <li>Free to use on the web today; an iPhone app is on the way</li>
+      </ul>
+      <div class="btns">
+        <a class="btn" href="fitfuel/">Open FitFuel</a>
+        <a class="btn ghost" href="products.html">More about FitFuel</a>
+      </div>
+    </div>
 
-  <h2>Contact</h2>
-  <div class="card contact">
-    <h3>Get in touch</h3>
-    <p>Questions, support or business: <a href="mailto:support@9-slicestudios.com">support@9-slicestudios.com</a></p>
-  </div>
+    <h2>How we build</h2>
+    <div class="grid">
+      <div class="card"><h3>Private by default</h3><p>Our apps work without an account and keep your information on your own device. We do not sell personal data.</p></div>
+      <div class="card"><h3>Works anywhere</h3><p>Everything is built to run offline first, so a weak signal at the gym or the grocery store never gets in the way.</p></div>
+      <div class="card"><h3>For everyone</h3><p>Large touch targets, readable text, dark mode, and support for screen readers and keyboard use are part of the first version, not an afterthought.</p></div>
+      <div class="card"><h3>Honest numbers</h3><p>Where an app gives an estimate, it says so and shows where the figure comes from. No hype and no pressure.</p></div>
+    </div>
+
+    <h2>The company</h2>
+    <div class="card soft">
+      <p>9-Slice Studios LLC is a limited liability company registered in Ohio, United States. We are a small, independent team: the people who build the apps are the people who answer your email.</p>
+      <div class="btns">
+        <a class="btn ghost" href="about.html">About us</a>
+        <a class="btn ghost" href="mailto:support@9-slicestudios.com">support@9-slicestudios.com</a>
+      </div>
+    </div>
+  </main>
 
   <footer>
-    <p>© 2026 9-Slice Studios LLC · <a href="fitfuel/legal/privacy.html">FitFuel privacy policy</a> · <a href="fitfuel/legal/terms.html">FitFuel terms</a></p>
+    <nav aria-label="Footer">
+      <a href="products.html">Products</a><a href="about.html">About</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="fitfuel/legal/privacy.html">FitFuel privacy policy</a><a href="fitfuel/legal/terms.html">FitFuel terms</a>
+    </nav>
+    <p>© 2026 9-Slice Studios LLC. All rights reserved.</p>
   </footer>
-</main>
+</div>
 </body>
 </html>
