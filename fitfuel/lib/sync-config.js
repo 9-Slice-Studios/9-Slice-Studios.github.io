@@ -1,1 +1,1 @@
-window.FTK_SYNC={url:"https://fmwegmpgcyureaibavys.supabase.co",key:"sb_publishable_7MNtu4FjCO_nirQZXrfZaw_elVCoTzL",googleWeb:"",googleIos:"",appleWeb:"",appleIos:!1};
+window.FTK_SYNC={url:"https://fmwegmpgcyureaibavys.supabase.co",key:"sb_publishable_7MNtu4FjCO_nirQZXrfZaw_elVCoTzL",showSignIn:!1,googleWeb:"440173190290-060ja21ndeb3e08fg83j1chbb015q6ge.apps.googleusercontent.com",googleIos:"440173190290-f9tpsgp7vlmv3kva7188l0d5f7ps2ibn.apps.googleusercontent.com",appleWeb:"",appleIos:!1};
